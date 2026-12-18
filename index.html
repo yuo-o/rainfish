@@ -7,11 +7,16 @@
     <title>Pen</title>
   </head>
   <body>
-<body onLoad="show()">      
-  <div id="ncyu">
-    <img id="ico">
+  <div class="game">
+  <h1>✨ 今日運氣轉盤 ✨</h1>
+  <p class="subtitle">你今日的運氣如何呢？</p>
+  <div class="wheel-container">
+    <div class="pointer"></div>
+    <canvas id="wheel" width="500" height="500"></canvas>
   </div>
-</body>
+  <button id="spinBtn">🎯 開始旋轉</button>
+  <div id="result">來試試吧！</div>
+</div>
     <script src="./script.js"></script>
   </body>
 </html>
